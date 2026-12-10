@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "nurseverseai.myapp",
+        "sha256_cert_fingerprints": ["11:C1:69:54:23:74:81:C7:18:FA:D0:2B:59:BF:34:A6:ED:6F:18:42:67:67:9F:AF:0F:EE:21:8D:96:61:6D:34"]
+      }
+    }]

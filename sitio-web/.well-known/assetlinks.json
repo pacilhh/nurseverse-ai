@@ -1,0 +1,22 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "nurseverseai.myapp",
+      "sha256_cert_fingerprints": [
+        "F0:19:1E:33:0D:5F:BE:D0:75:5D:44:2D:9C:5E:EE:ED:F9:B7:E8:56:B2:D1:B6:D1:E4:0E:95:81:9A:EC:C9:3D",
+        "6D:28:79:0C:A5:74:FF:A1:4E:EE:8B:B4:20:27:C8:B3:19:0C:DF:E3:08:1A:C7:A5:B6:AF:5A:04:0B:97:3D:4B",
+        "11:C1:69:54:23:74:81:C7:18:FA:D0:2B:59:BF:34:A6:ED:6F:18:42:67:67:9F:AF:0F:EE:21:8D:96:61:6D:34"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "cl.nurseverseai.app",
+      "sha256_cert_fingerprints": ["11:C1:69:54:23:74:81:C7:18:FA:D0:2B:59:BF:34:A6:ED:6F:18:42:67:67:9F:AF:0F:EE:21:8D:96:61:6D:34"]
+    }
+  }
+]

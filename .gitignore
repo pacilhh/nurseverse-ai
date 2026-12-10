@@ -1,0 +1,27 @@
+# Este repositorio publica SOLO: ebooks terminados, recursos descargables y la app.
+# Todo lo demas de la carpeta (borradores, imagenes, capturas, documentos internos,
+# claves y llaves de firma) se queda solo en el computador.
+/*
+!/.gitignore
+!/README.md
+!/app-android/
+!/sitio-web/
+!/EBOOKS/
+/EBOOKS/*
+!/EBOOKS/ChatGPT-para-Enfermeria-NurseVerse-AI_1.pdf
+!/EBOOKS/Seis-horas-NurseVerse-AI.pdf
+!/EBOOKS/EBOOK1/
+/EBOOKS/EBOOK1/*
+!/EBOOKS/EBOOK1/recursos descargables/
+/EBOOKS/EBOOK1/recursos descargables/*
+!/EBOOKS/EBOOK1/recursos descargables/0*
+
+# Nunca subir, aunque aparezcan dentro de las carpetas permitidas
+*.keystore
+*.jks
+signing-key-info.txt
+*firebase-adminsdk*.json
+*.env
+~$*
+Thumbs.db
+desktop.ini

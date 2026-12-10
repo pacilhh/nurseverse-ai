@@ -1,0 +1,90 @@
+/* NurseVerse · estilos de inicio de sesión y perfil (usan los tokens de la app base) */
+.boot{display:grid;justify-items:center;gap:8px;padding-top:12vh;color:var(--muted)}
+.boot .hero{width:min(320px,90%)}
+.auth{display:grid;gap:4px;padding-top:8px}
+.auth .hero{margin-bottom:6px}
+.authtop{display:flex;justify-content:flex-end;margin:10px 0 -4px}
+.me .langsw{margin-left:auto}
+.me .metext{flex:1}
+.authcard h2{font-size:22px;margin:0}
+.authcard .lead{margin:4px 0 6px;color:var(--muted);font-size:14px}
+.authcard form .btn{margin-top:16px}
+.pw{position:relative}
+.pw input{padding-right:78px}
+.pwtoggle{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:var(--brand-soft);color:var(--brand);font:600 13px var(--display);padding:6px 10px;border-radius:999px;cursor:pointer}
+.hint{font-size:12px;color:var(--muted);margin:6px 0 0}
+.linkbtn{border:0;background:none;color:var(--brand);font:600 14px var(--body);padding:8px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.or{display:flex;align-items:center;gap:10px;margin:14px 0 10px;color:var(--muted);font-size:13px}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.ssos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ssos.one{grid-template-columns:1fr}
+.sso{display:flex;align-items:center;justify-content:center;gap:10px;min-height:46px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;font:600 15px var(--body);cursor:pointer;box-shadow:var(--shadow)}
+.sso:hover{border-color:color-mix(in srgb,var(--brand) 40%,var(--line))}
+.sso:disabled,.btn:disabled{opacity:.6;cursor:wait}
+.switch{margin:12px 0 0;font-size:14px;color:var(--muted);text-align:center}
+.demo p{font-size:14px}
+.demo code{font-size:13px;background:var(--brand-soft);padding:1px 6px;border-radius:6px}
+.flash{border-radius:12px;padding:10px 12px;margin:8px 0;font-size:14px}
+.flash.err{background:color-mix(in srgb,var(--bad) 12%,transparent);color:var(--bad);border:1px solid color-mix(in srgb,var(--bad) 30%,transparent)}
+.flash.ok{background:color-mix(in srgb,var(--ok) 12%,transparent);color:var(--ok);border:1px solid color-mix(in srgb,var(--ok) 30%,transparent)}
+
+/* Avatar */
+.avatar{display:inline-grid;place-items:center;border-radius:50%;background:var(--grad) center/cover no-repeat;color:#fff;font-family:var(--display);font-weight:600;flex:none;overflow:hidden}
+.avatar.has-photo{color:transparent;background-color:var(--card)}
+.avatar.md{width:48px;height:48px;font-size:17px;box-shadow:0 0 0 2px var(--card),0 0 0 4px color-mix(in srgb,var(--brand) 45%,transparent)}
+.avatar.xl{width:88px;height:88px;font-size:30px;box-shadow:0 0 0 3px var(--card),0 0 0 5px color-mix(in srgb,var(--brand) 45%,transparent)}
+
+/* Inicio personalizado */
+.me{display:flex;align-items:center;gap:12px;margin:4px 2px 12px}
+.mebtn{border:0;background:none;padding:0;cursor:pointer;border-radius:50%}
+.metext{min-width:0}
+.metext h2{margin:0;font-size:18px;font-weight:600}
+.metext span{display:block;font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.metext span::first-letter{text-transform:uppercase}
+.quick{display:flex;gap:8px;overflow-x:auto;margin:0 -2px 14px;padding:2px 2px 4px;scrollbar-width:none}
+.quick::-webkit-scrollbar{display:none}
+.quick button{flex:none;display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 14px 5px 5px;font:600 13px var(--body);cursor:pointer;box-shadow:var(--shadow)}
+.quick .chip{width:30px;height:30px;border-radius:50%;display:grid;place-items:center}
+.quick .chip svg{width:16px;height:16px}
+
+/* Perfil */
+.welcome{margin:6px 0 12px}
+.welcome h2{margin:0 0 4px;font-size:20px;background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+.welcome p{margin:0;color:var(--muted);font-size:14px}
+.pcard{display:flex;align-items:center;gap:16px}
+.pinfo{display:grid;gap:1px;min-width:0}
+.pinfo b{font-family:var(--display);font-weight:600;font-size:17px}
+.pinfo small{color:var(--muted);font-size:13px;overflow:hidden;text-overflow:ellipsis}
+.pactions{display:flex;align-items:center;gap:12px;margin-top:8px;flex-wrap:wrap}
+.btn.small{width:auto;margin:0;padding:8px 14px;font-size:13px;display:inline-block;cursor:pointer}
+.btn.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 50%,transparent)}
+.linkbtn.danger{color:var(--bad);display:block;margin:14px auto 0}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.segopt{margin:0;color:var(--ink)}
+.segopt input{position:absolute;opacity:0;pointer-events:none}
+.segopt span{display:inline-block;padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-size:14px;cursor:pointer;background:var(--bg)}
+.segopt input:checked+span{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600}
+.segopt input:focus-visible+span{outline:2px solid var(--brand);outline-offset:2px}
+.favs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.fav{display:flex;align-items:center;gap:8px;margin:0;color:var(--ink);font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--bg);cursor:pointer}
+.fav input{width:18px;height:18px;accent-color:var(--brand);flex:none}
+.fav:has(input:checked){border-color:var(--brand);background:var(--brand-soft)}
+
+/* Prueba gratuita y planes */
+.planchip{display:block;width:100%;text-align:left;border:1px solid color-mix(in srgb,var(--brand) 30%,var(--line));background:var(--brand-soft);color:var(--brand);border-radius:12px;padding:9px 12px;margin:0 0 12px;font:600 13px var(--body);cursor:pointer}
+.planchip.warn{border-color:color-mix(in srgb,var(--warn) 45%,transparent);background:color-mix(in srgb,var(--warn) 12%,transparent);color:var(--warn)}
+.planchip.ok{border-color:color-mix(in srgb,var(--ok) 40%,transparent);background:color-mix(in srgb,var(--ok) 12%,transparent);color:var(--ok)}
+.plans{display:grid;gap:12px;margin-bottom:12px}
+.plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.plan.top{border:2px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,var(--grad) border-box}
+.plan h3{margin:0;font-size:16px}
+.plan .price{font-family:var(--display);font-weight:700;font-size:28px;margin:6px 0 2px;background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.plan p{margin:0;color:var(--muted);font-size:13px}
+.plan .btn{margin-top:12px}
+.plan .badge{position:absolute;top:-10px;right:14px;background:var(--grad);color:#fff;font:600 11px var(--display);letter-spacing:.04em;padding:3px 10px;border-radius:999px}
+.paycard{text-align:center;padding:24px 18px}
+.paycard h2{font-size:20px}
+.paycard .typing{justify-content:center;margin-top:10px}
+
+/* Texto grande */
+html.nv-big .app{zoom:1.12}
